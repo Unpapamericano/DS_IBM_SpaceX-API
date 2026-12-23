@@ -1,3 +1,16 @@
+# SpaceX REST API
+
+Explore the upstream API documentation, example queries, and client libraries.
+
+This repository is a fork of [r-spacex/SpaceX-API](https://github.com/r-spacex/SpaceX-API). The upstream documentation follows.
+
+## Start here
+
+- [docs/README.md](docs/README.md)
+- [docs/queries.md](docs/queries.md)
+- [docs/clients.md](docs/clients.md)
+
+
 <p align="center"><img src="https://live.staticflickr.com/65535/49185149122_37f5c52e43_k.jpg"></p>
 
 <h1 align="center">SpaceX REST API</h1>
@@ -155,3 +168,7 @@ GET https://api.spacexdata.com/v5/launches/latest
 
 * If you have any questions or corrections, please open an issue and we'll get it merged ASAP
 * For any other questions or concerns, just shoot me an email.
+
+## License
+
+See the [repository license](LICENSE).
